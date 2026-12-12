@@ -1,0 +1,7 @@
+text,intent
+Please reset my debit card PIN,card_pin_reset
+I think this transaction is fraud,fraud_report
+Can I see my current account balance,account_balance
+Where is my refund,refund_status
+My card was stolen please block it,card_block
+Show me my bank statement,statement
